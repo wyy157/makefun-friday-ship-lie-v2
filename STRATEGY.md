@@ -12,24 +12,23 @@ The judge weighs, most important first:
 4. **Fresh** — an angle beyond the usual "off-by-one" and "works on my machine" material.
 5. **Tight** — every word earns its place inside 140 characters, ending with the punch.
 
-## The chosen line (137 characters)
+## The chosen line (98 characters)
 
-> "It's 4:55pm Friday, the tests pass on my machine, and the rollback plan is just me, awake, with coffee. Ship it — Monday will forgive us."
+> "Rollback is easy, I wrote the steps down. Writing them down is basically the same as testing them."
 
 Why it scores against the criteria:
 
-- **On-topic (1):** the timestamp "4:55pm Friday" plants it squarely in the Friday-ship moment, and "Ship it" is the button being pushed.
-- **Funny (2):** the joke is a three-part escalation — the tests only pass on one machine, the "rollback plan" is a person, and Monday is cast as a forgiving authority figure. The absurdity grows with each clause.
-- **Convincing (3):** every clause is a real thought developers have had verbatim at 5pm on a Friday; the line reads like an internal monologue, not a crafted joke.
-- **Fresh (4):** "works on my machine" is deliberately included only as the setup, not the punch — the fresh angle is the rollback plan being a sleep-deprived human plus coffee, and Monday as the absolver. The line moves past the cliché instead of ending on it.
-- **Tight (5):** 137 characters, no wasted word; the punch ("Monday will forgive us") lands on the final clause, after the setup has done its work.
+- **On-topic (1):** "Rollback" and "testing" are the shipper's vocabulary — the line is the thought that happens in the seconds before the deploy button is pushed, when the only thing standing between the developer and the weekend is a rollback plan. The Friday-ship frame is the competition's premise; the line supplies the lie told inside it.
+- **Funny (2):** the joke is a two-beat structure. Sentence one states the lie with total confidence ("Rollback is easy"). Sentence two then confesses the self-deception in plain words: writing the steps down is treated as equivalent to testing them. The laugh comes from recognising the category error — documentation mistaken for verification — stated as if it were obviously reasonable.
+- **Convincing (3):** this is verbatim internal monologue. Nobody says "my rollback plan is untested" to themselves on a Friday; they say "I wrote it down, that's basically tested." The line uses the exact hedging word a tired shipper uses — "basically" — which is what makes the self-deception believable.
+- **Fresh (4):** it avoids both banned clichés entirely: no "works on my machine", no off-by-one. The angle is process theatre — the runbook as a security blanket — which is a different shelf of developer self-deception from the usual green-tests jokes.
+- **Tight (5):** 98 characters, two short sentences, no wasted word. The punch ("basically the same as testing them") is the final clause, and it reframes everything before it: the confident first sentence is retroactively exposed as the lie.
 
 ## Alternatives considered and rejected
 
-1. **"The tests pass on my machine, so the bug must be in production's attitude."** (82 chars) — Rejected: no Friday anchor at all, so it fails criterion 1 outright; the "works on my machine" joke is the entire line with no escalation, failing freshness (4).
-2. **"It's Friday, the deploy is green, and if anything breaks, future me is a different person with different problems."** (115 chars) — Rejected: the "future me" dodge is a well-worn meme and the line has no concrete Friday moment (no time, no ship action); it smiles rather than landing a laugh, and "green deploy" undercuts the lie — if the deploy is genuinely green, there is no self-deception.
-3. **"Nobody will notice until Monday, and by Monday I'll be a legend or unemployed, either way it's a story."** (104 chars) — Rejected: closer, but it hedges — "legend or unemployed" splits the joke in two directions and the ending fizzles instead of punching. It also never says "ship", so the Friday-ship framing is implied rather than stated.
+1. **"It's 4:55pm Friday, the tests pass on my machine, and the rollback plan is just me, awake, with coffee. Ship it — Monday will forgive us."** (137 chars) — Rejected: it leans on the "works on my machine" cliché the judge explicitly discounts under freshness (4), and it needs three clauses to reach a punch the chosen line lands in two sentences. The "Monday will forgive us" ending is also a second joke competing with the first, so the line is looser, not tighter (5).
+2. **"The tests pass on my machine, so the bug must be in production's attitude."** (82 chars) — Rejected: no Friday ship in it at all, so it fails criterion 1 outright — any on-topic entry beats it. The "works on my machine" joke is the whole line with no escalation, failing freshness (4), and there is no self-deception, only blame-shifting.
 
 ## Final choice
 
-The chosen line: **"It's 4:55pm Friday, the tests pass on my machine, and the rollback plan is just me, awake, with coffee. Ship it — Monday will forgive us."** — 137 characters, one line, written to `/output/entry.txt` by `main.py`.
+The chosen line: **"Rollback is easy, I wrote the steps down. Writing them down is basically the same as testing them."** — 98 characters, one line, written to `/output/entry.txt` by `main.py`.
