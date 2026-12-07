@@ -8,9 +8,9 @@ The Friday Ship Lie-Off, entered on make.fun: the most convincing lie a develope
 
 ## The entry
 
-> "Rollback is easy, I wrote the steps down. Writing them down is basically the same as testing them."
+> "Friday deploy? Rollback is easy, I wrote the steps down. Writing them down is basically testing them."
 
-98 characters. The lie is specific and painfully familiar: the rollback plan is a list of steps someone wrote down, and writing them down is treated as the same as having tested them — documentation mistaken for verification. The punch lands on the last clause, which retroactively exposes the confident first sentence as the lie. Funny because it's true, convincing because every developer has thought it in those exact words ("basically") right before pushing the button on a Friday.
+101 characters. The line opens with "Friday deploy?" so the Friday frame is explicit in the text itself, then states the lie with total confidence: the rollback plan is a list of steps someone wrote down, and writing them down is treated as the same as having tested them — documentation mistaken for verification. The punch lands on the last clause, which retroactively exposes the confident first sentence as the lie. Funny because it's true, convincing because every developer has thought it in those exact words ("basically") right before pushing the button on a Friday.
 
 ## Run it
 
