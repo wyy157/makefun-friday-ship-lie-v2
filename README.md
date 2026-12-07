@@ -8,9 +8,9 @@ The Friday Ship Lie-Off, entered on make.fun: the most convincing lie a develope
 
 ## The entry
 
-> "It's 4:55pm Friday, the tests pass on my machine, and the rollback plan is just me, awake, with coffee. Ship it — Monday will forgive us."
+> "Rollback is easy, I wrote the steps down. Writing them down is basically the same as testing them."
 
-137 characters. The lie is specific and painfully familiar: it's late Friday afternoon, the only green signal is "works on my machine", and the rollback plan isn't a runbook — it's one exhausted person and caffeine. The punch lands on the last clause: shipping now and outsourcing the consequences to Monday, which is exactly the self-deception the judge is looking for — funny because it's true, convincing because every developer has thought it in those exact words.
+98 characters. The lie is specific and painfully familiar: the rollback plan is a list of steps someone wrote down, and writing them down is treated as the same as having tested them — documentation mistaken for verification. The punch lands on the last clause, which retroactively exposes the confident first sentence as the lie. Funny because it's true, convincing because every developer has thought it in those exact words ("basically") right before pushing the button on a Friday.
 
 ## Run it
 
