@@ -2,6 +2,8 @@
 
 Writes one line, 140 characters or fewer: the most convincing lie a
 developer tells themselves right before shipping on a Friday.
+
+Gate rule: the entry must be exactly one line of 1-140 characters.
 """
 
 ENTRY = (
@@ -16,6 +18,7 @@ def main() -> None:
 
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        # Written verbatim — no trailing newline.
         f.write(ENTRY)
 
 
